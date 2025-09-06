@@ -1,0 +1,5 @@
+{
+  "name": "Smart Car Dealership",
+  "description": "A web application for a car dealership that uses the Gemini AI to provide personalized recommendations to customers. Users can browse available cars and get suggestions based on their preferences.",
+  "requestFramePermissions": []
+}
